@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sustituye TU-DOMINIO.com por tu dominio real cuando lo tengas.
+Sitemap: https://TU-DOMINIO.com/sitemap.xml

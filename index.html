@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOY DRAKITO — Desarrollador Front-end</title>
+  <meta name="description" content="Portafolio de SOY DRAKITO, desarrollador front-end especializado en interfaces modernas, accesibles y de alto rendimiento." />
+  <meta name="author" content="SOY DRAKITO" />
+  <meta name="theme-color" content="#07090f" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SOY DRAKITO — Desarrollador Front-end" />
+  <meta property="og:description" content="Interfaces que unen diseño y código. Sitios rápidos, accesibles y con atención al detalle." />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Cuando tengas tu dominio propio, sustituye TU-DOMINIO.com en este bloque
+       y quita los comentarios. Estas etiquetas mejoran cómo se ve el enlace al
+       compartirlo y evitan contenido duplicado. -->
+  <!--
+  <link rel="canonical" href="https://TU-DOMINIO.com/" />
+  <meta property="og:url" content="https://TU-DOMINIO.com/" />
+  <meta property="og:site_name" content="SOY DRAKITO" />
+  <meta property="og:image" content="https://TU-DOMINIO.com/assets/logo.png" />
+  <meta property="og:image:alt" content="Logotipo de SOY DRAKITO" />
+  <meta name="twitter:image" content="https://TU-DOMINIO.com/assets/logo.png" />
+  -->
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar al contenido</a>
+
+  <!-- Efectos de fondo -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Cabecera / Navegación -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio" aria-label="Página de inicio de SOY DRAKITO">
+        <span class="logo-mark"><img src="assets/logo.png" alt="" width="40" height="40" /></span>
+        <span class="logo-text">SOY DRAKITO</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link is-active">Inicio</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre mí</a></li>
+          <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+          <li><a href="#projetos" class="nav-link">Proyectos</a></li>
+          <li><a href="#experiencia" class="nav-link">Experiencia</a></li>
+          <li><a href="#contato" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema claro y oscuro" title="Alternar tema">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" />
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+          </svg>
+        </button>
+
+        <a class="btn btn-primary btn-sm header-cta" href="#contato">Hablemos</a>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero section" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge reveal">
+            <span class="pulse-dot"></span>
+            Disponible para nuevos proyectos
+          </span>
+
+          <h1 class="hero-title reveal" style="--d:.05s">
+            Interfaces que unen
+            <span class="grad-text">diseño y código</span>.
+          </h1>
+
+          <p class="hero-text reveal" style="--d:.1s">
+            <strong>SOY DRAKITO</strong>, desarrollador front-end. Creo sitios rápidos,
+            accesibles y con una atención obsesiva al detalle — desde el primer wireframe hasta el deploy.
+          </p>
+
+          <div class="hero-actions reveal" style="--d:.15s">
+            <a class="btn btn-primary" href="#projetos">
+              Ver proyectos
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contato">Hablemos</a>
+          </div>
+
+          <ul class="socials reveal" style="--d:.2s" aria-label="Redes sociales">
+            <li>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.42c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.78 2.7 1.27 3.36.97.1-.75.4-1.27.73-1.56-2.55-.3-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.3-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.19a11 11 0 0 1 5.79 0c2.2-1.5 3.17-1.19 3.17-1.19.63 1.59.23 2.76.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 12 .5Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.64h.05c.53-.96 1.83-1.97 3.77-1.97 4.03 0 4.78 2.54 4.78 5.85V21h-4v-5.65c0-1.35-.03-3.09-1.93-3.09-1.94 0-2.24 1.47-2.24 2.99V21h-4V9Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" aria-label="Dribbble">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.6 4.6a8.3 8.3 0 0 1 1.9 5.1c-.3-.06-3.2-.65-6.1-.3-.13-.3-.25-.6-.4-.9 3.2-1.3 4.5-3.2 4.6-3.9ZM12 3.6c2 0 3.9.75 5.3 2-.1.6-1.2 2.4-4.3 3.5A42 42 0 0 0 9.9 4c.7-.2 1.4-.4 2.1-.4ZM8.1 4.7a50 50 0 0 1 3.1 5.1c-3.9 1-7.3 1-7.7 1a8.5 8.5 0 0 1 4.6-6.1ZM3.5 12v-.3c.4 0 4.4.06 8.6-1.2.24.47.47.95.68 1.43-3.6 1-5.5 4.2-5.7 4.5A8.4 8.4 0 0 1 3.5 12Zm3.9 6.1c.14-.3 1.5-2.9 5.2-4.2a35 35 0 0 1 1.8 6.4 8.4 8.4 0 0 1-7-2.2Zm8.4 1.2a37 37 0 0 0-1.6-6c2.7-.4 5 .3 5.3.4a8.4 8.4 0 0 1-3.7 5.6Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:juancarlospopa09@gmail.com" aria-label="Correo electrónico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.15s">
+          <div class="glow-border">
+            <div class="editor">
+              <div class="editor-bar">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="editor-file">dev.ts</span>
+              </div>
+              <pre class="editor-code" aria-label="Fragmento de código de ejemplo"><code><span class="tok-kw">const</span> <span class="tok-var">dev</span> = {
+  <span class="tok-key">nombre</span>: <span class="tok-str">"SOY DRAKITO"</span>,
+  <span class="tok-key">foco</span>: <span class="tok-str">"Front-end &amp; UI"</span>,
+  <span class="tok-key">stack</span>: [<span class="tok-str">"React"</span>, <span class="tok-str">"TypeScript"</span>, <span class="tok-str">"Node"</span>],
+  <span class="tok-key">café</span>: <span class="tok-num">Infinity</span>,
+  <span class="tok-key">disponible</span>: <span class="tok-bool">true</span>,
+};</code></pre>
+              <div class="editor-foot">
+                <span class="status"><span class="pulse-dot"></span> compilado correctamente</span>
+                <span class="branch">main</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card float-card-1">
+            <span class="float-ico">⚡</span>
+            <div>
+              <strong>98</strong>
+              <small>Lighthouse</small>
+            </div>
+          </div>
+          <div class="float-card float-card-2">
+            <span class="float-ico">✨</span>
+            <div>
+              <strong>Píxel</strong>
+              <small>perfecto</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>React</span><span>TypeScript</span><span>Next.js</span><span>Node.js</span><span>Figma</span><span>Tailwind</span><span>Vite</span><span>GraphQL</span><span>Accesibilidad</span>
+            <span>React</span><span>TypeScript</span><span>Next.js</span><span>Node.js</span><span>Figma</span><span>Tailwind</span><span>Vite</span><span>GraphQL</span><span>Accesibilidad</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 — Sobre mí</span>
+          <h2 class="section-title">Curioso por naturaleza, detallista por elección.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-figure reveal">
+            <div class="portrait">
+              <div class="portrait-glow"></div>
+              <div class="avatar"><img src="assets/logo.png" alt="SOY DRAKITO" width="280" height="280" /></div>
+              <div class="portrait-tag">
+                <span class="pulse-dot"></span> Abierto a freelances
+              </div>
+            </div>
+            <div class="stats">
+              <div class="stat">
+                <strong data-count="5">0</strong><span>+</span>
+                <small>años de experiencia</small>
+              </div>
+              <div class="stat">
+                <strong data-count="42">0</strong><span>+</span>
+                <small>proyectos entregados</small>
+              </div>
+              <div class="stat">
+                <strong data-count="18">0</strong><span>+</span>
+                <small>clientes satisfechos</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="lead reveal">
+              Transformo ideas en productos digitales que a la gente le encanta usar.
+              Trabajo en la intersección entre diseño e ingeniería, cuidando cada
+              transición, estado y detalle tipográfico.
+            </p>
+            <p class="reveal" style="--d:.05s">
+              En los últimos años he colaborado con startups y agencias construyendo desde
+              landing pages de alta conversión hasta design systems utilizados por decenas
+              de desarrolladores. Creo que una buena interfaz es invisible: solo aparece
+              cuando falla — y mi trabajo es que nunca falle.
+            </p>
+
+            <ul class="check-list reveal" style="--d:.1s">
+              <li><span class="check">✓</span> Código limpio, tipado y testeable</li>
+              <li><span class="check">✓</span> Rendimiento y accesibilidad como requisito, no extra</li>
+              <li><span class="check">✓</span> Comunicación clara y entregas predecibles</li>
+            </ul>
+
+            <div class="about-cta reveal" style="--d:.15s">
+              <a class="btn btn-primary" href="#contato">Trabaja conmigo</a>
+              <a class="link-arrow" href="#experiencia">
+                Ver trayectoria
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section" id="habilidades">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 — Habilidades</span>
+          <h2 class="section-title">Herramientas que domino a diario.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skills-bars reveal">
+            <div class="skill">
+              <div class="skill-top"><span>Front-end</span><span class="skill-value">95%</span></div>
+              <div class="bar"><span data-level="95"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-top"><span>Diseño UI/UX</span><span class="skill-value">85%</span></div>
+              <div class="bar"><span data-level="85"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-top"><span>Back-end y APIs</span><span class="skill-value">75%</span></div>
+              <div class="bar"><span data-level="75"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-top"><span>Pruebas y rendimiento</span><span class="skill-value">80%</span></div>
+              <div class="bar"><span data-level="80"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-top"><span>DevOps y despliegue</span><span class="skill-value">65%</span></div>
+              <div class="bar"><span data-level="65"></span></div>
+            </div>
+          </div>
+
+          <div class="skills-cards">
+            <article class="card skill-card reveal" style="--d:.05s">
+              <div class="card-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>
+              </div>
+              <h3>Front-end</h3>
+              <p>Interfaces componentizadas, adaptables y accesibles.</p>
+              <ul class="tags"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind</li></ul>
+            </article>
+
+            <article class="card skill-card reveal" style="--d:.1s">
+              <div class="card-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <h3>Diseño de producto</h3>
+              <p>Del wireframe al prototipo navegable, centrado en el usuario.</p>
+              <ul class="tags"><li>Figma</li><li>Design System</li><li>Prototipado</li></ul>
+            </article>
+
+            <article class="card skill-card reveal" style="--d:.15s">
+              <div class="card-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3Z"/><path d="M4 7v5c0 1.7 3.6 3 8 3s8-1.3 8-3V7"/><path d="M4 12v5c0 1.7 3.6 3 8 3s8-1.3 8-3v-5"/></svg>
+              </div>
+              <h3>Back-end</h3>
+              <p>APIs REST y GraphQL, bases de datos e integraciones.</p>
+              <ul class="tags"><li>Node.js</li><li>PostgreSQL</li><li>Prisma</li><li>GraphQL</li></ul>
+            </article>
+
+            <article class="card skill-card reveal" style="--d:.2s">
+              <div class="card-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg>
+              </div>
+              <h3>Rendimiento</h3>
+              <p>Core Web Vitals en verde y un bundle ligero.</p>
+              <ul class="tags"><li>Lighthouse</li><li>Vite</li><li>Caché</li><li>SEO</li></ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 — Proyectos</span>
+          <h2 class="section-title">Trabajos seleccionados.</h2>
+          <p class="section-sub">Una muestra de lo que he construido recientemente. Haz clic para explorar.</p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Filtrar proyectos por categoría">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true" type="button">Todos</button>
+          <button class="filter" data-filter="web" role="tab" aria-selected="false" type="button">Web</button>
+          <button class="filter" data-filter="mobile" role="tab" aria-selected="false" type="button">Móvil</button>
+          <button class="filter" data-filter="ui" role="tab" aria-selected="false" type="button">Interfaz</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="card project" data-category="web">
+            <div class="project-thumb thumb-1">
+              <span class="thumb-badge">Web</span>
+              <svg class="thumb-art" viewBox="0 0 200 120" aria-hidden="true">
+                <rect x="24" y="26" width="152" height="16" rx="8" />
+                <rect x="24" y="52" width="96" height="8" rx="4" opacity=".6" />
+                <rect x="24" y="68" width="120" height="8" rx="4" opacity=".4" />
+                <rect x="24" y="90" width="60" height="14" rx="7" opacity=".9" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Finora — Panel financiero</h3>
+              <p>Panel con gráficos en tiempo real, objetivos e informes exportables.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Chart.js</li></ul>
+              <div class="project-links">
+                <a href="#" class="link-arrow" aria-label="Ver demo de Finora">Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+                <a href="#" class="link-arrow" aria-label="Ver código de Finora">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project" data-category="mobile">
+            <div class="project-thumb thumb-2">
+              <span class="thumb-badge">Móvil</span>
+              <svg class="thumb-art" viewBox="0 0 200 120" aria-hidden="true">
+                <circle cx="100" cy="52" r="18" />
+                <path d="M62 96c6-16 20-24 38-24s32 8 38 24" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Nimbus — Clima inteligente</h3>
+              <p>Previsión por horas con alertas y widget para la pantalla de inicio.</p>
+              <ul class="tags"><li>React Native</li><li>Expo</li><li>API</li></ul>
+              <div class="project-links">
+                <a href="#" class="link-arrow" aria-label="Ver demo de Nimbus">Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+                <a href="#" class="link-arrow" aria-label="Ver código de Nimbus">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project" data-category="ui">
+            <div class="project-thumb thumb-3">
+              <span class="thumb-badge">Interfaz</span>
+              <svg class="thumb-art" viewBox="0 0 200 120" aria-hidden="true">
+                <rect x="30" y="28" width="50" height="64" rx="10" />
+                <rect x="92" y="28" width="34" height="30" rx="8" opacity=".8" />
+                <rect x="92" y="64" width="34" height="28" rx="8" opacity=".6" />
+                <rect x="134" y="28" width="36" height="64" rx="10" opacity=".4" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Aurora UI — Design system</h3>
+              <p>Biblioteca con más de 60 componentes documentados y tokens de tema.</p>
+              <ul class="tags"><li>Figma</li><li>Storybook</li><li>Tokens</li></ul>
+              <div class="project-links">
+                <a href="#" class="link-arrow" aria-label="Ver demo de Aurora UI">Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+                <a href="#" class="link-arrow" aria-label="Ver código de Aurora UI">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project" data-category="web">
+            <div class="project-thumb thumb-4">
+              <span class="thumb-badge">Web</span>
+              <svg class="thumb-art" viewBox="0 0 200 120" aria-hidden="true">
+                <path d="M40 92V52a16 16 0 0 1 16-16h40l16 16h32a16 16 0 0 1 16 16v24a16 16 0 0 1-16 16H56a16 16 0 0 1-16-16Z" />
+                <circle cx="152" cy="40" r="12" opacity=".7" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Mercado Local — E-commerce</h3>
+              <p>Tienda completa con checkout, cupones y panel de pedidos.</p>
+              <ul class="tags"><li>Next.js</li><li>Stripe</li><li>Prisma</li></ul>
+              <div class="project-links">
+                <a href="#" class="link-arrow" aria-label="Ver demo de Mercado Local">Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+                <a href="#" class="link-arrow" aria-label="Ver código de Mercado Local">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project" data-category="mobile">
+            <div class="project-thumb thumb-5">
+              <span class="thumb-badge">Móvil</span>
+              <svg class="thumb-art" viewBox="0 0 200 120" aria-hidden="true">
+                <circle cx="70" cy="60" r="26" opacity=".9" />
+                <circle cx="112" cy="60" r="26" opacity=".6" />
+                <circle cx="154" cy="60" r="26" opacity=".35" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Trilha — Hábitos diarios</h3>
+              <p>Rachas, recordatorios y estadísticas con foco en la simplicidad.</p>
+              <ul class="tags"><li>Flutter</li><li>SQLite</li><li>Notificaciones</li></ul>
+              <div class="project-links">
+                <a href="#" class="link-arrow" aria-label="Ver demo de Trilha">Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+                <a href="#" class="link-arrow" aria-label="Ver código de Trilha">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project" data-category="ui">
+            <div class="project-thumb thumb-6">
+              <span class="thumb-badge">Interfaz</span>
+              <svg class="thumb-art" viewBox="0 0 200 120" aria-hidden="true">
+                <path d="M40 88 80 32l30 40 20-24 30 40Z" opacity=".85" />
+                <circle cx="146" cy="34" r="10" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Órbita — Sitio experimental</h3>
+              <p>Experiencia 3D con scroll cinematográfico y WebGL.</p>
+              <ul class="tags"><li>Three.js</li><li>GSAP</li><li>WebGL</li></ul>
+              <div class="project-links">
+                <a href="#" class="link-arrow" aria-label="Ver demo de Órbita">Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+                <a href="#" class="link-arrow" aria-label="Ver código de Órbita">Código</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="section" id="experiencia">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 — Experiencia</span>
+          <h2 class="section-title">Dónde he estado y qué he construido.</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card card">
+              <span class="timeline-period">2023 — Actualidad</span>
+              <h3>Front-end Sénior · Studio Pixel</h3>
+              <p>Liderazgo técnico de interfaces para clientes de fintech y salud. Estandaricé el design system y reduje el tiempo de entrega de funcionalidades en un 35%.</p>
+              <ul class="tags"><li>React</li><li>Design System</li><li>Liderazgo</li></ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="--d:.05s">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card card">
+              <span class="timeline-period">2021 — 2023</span>
+              <h3>Desarrollador Front-end · Nuvem Labs</h3>
+              <p>Construí paneles y aplicaciones web a gran escala, con foco en rendimiento y accesibilidad (WCAG AA).</p>
+              <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>GraphQL</li></ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="--d:.1s">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card card">
+              <span class="timeline-period">2019 — 2021</span>
+              <h3>Diseñador web · Freelance</h3>
+              <p>Sitios institucionales y landing pages para pequeños negocios, cuidando la identidad visual y la conversión.</p>
+              <ul class="tags"><li>UI Design</li><li>HTML/CSS</li><li>SEO</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="section section-tight" aria-labelledby="depoimentos-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">05 — Testimonios</span>
+          <h2 class="section-title" id="depoimentos-title">Quienes han trabajado conmigo.</h2>
+        </div>
+
+        <div class="testimonials">
+          <figure class="card testimonial reveal">
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>“Entrega impecable y comunicación clara. El nuevo sitio duplicó nuestra tasa de conversión en dos meses.”</blockquote>
+            <figcaption>
+              <span class="t-avatar">MC</span>
+              <span><strong>Marina Costa</strong><small>CEO · Mercado Local</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="card testimonial reveal" style="--d:.05s">
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>“Es raro encontrar a alguien que entienda de diseño y de código al mismo nivel. Se convirtió en pieza clave del equipo.”</blockquote>
+            <figcaption>
+              <span class="t-avatar">RS</span>
+              <span><strong>Rafael Souza</strong><small>CTO · Nuvem Labs</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="card testimonial reveal" style="--d:.1s">
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>“El design system que creó ahorra horas al equipo cada semana. Documentación impecable.”</blockquote>
+            <figcaption>
+              <span class="t-avatar">JB</span>
+              <span><strong>Julia Barros</strong><small>Product Lead · Studio Pixel</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="contact-wrap card reveal">
+          <div class="contact-copy">
+            <span class="eyebrow">06 — Contacto</span>
+            <h2 class="section-title">¿Construimos algo juntos?</h2>
+            <p>¿Tienes un proyecto en mente o solo quieres intercambiar ideas? Escríbeme — respondo en menos de 24 horas.</p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                </span>
+                <span><small>Correo</small><a href="mailto:juancarlospopa09@gmail.com">juancarlospopa09@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="contact-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                </span>
+                <span><small>Ubicación</small>República Dominicana. Santiago.</span>
+              </li>
+              <li>
+                <span class="contact-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                </span>
+                <span><small>Disponibilidad</small>Freelance y contratos</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="hp-field" aria-hidden="true">
+              <label for="_gotcha">No rellenar este campo</label>
+              <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off" />
+            </div>
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde el portafolio" />
+
+            <div class="field">
+              <label for="nome">Nombre</label>
+              <input type="text" id="nome" name="nome" placeholder="¿Cómo puedo llamarte?" autocomplete="name" required />
+              <span class="error-msg" data-for="nome"></span>
+            </div>
+
+            <div class="field">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="tu@ejemplo.com" autocomplete="email" required />
+              <span class="error-msg" data-for="email"></span>
+            </div>
+
+            <div class="field">
+              <label for="mensagem">Mensaje</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Cuéntame un poco sobre tu proyecto..." required></textarea>
+              <span class="error-msg" data-for="mensagem"></span>
+            </div>
+
+            <button class="btn btn-primary btn-block" type="submit" id="submitBtn">
+              Enviar mensaje
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 4 16 8-16 8 3-8-3-8Z"/></svg>
+            </button>
+
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#inicio" aria-label="SOY DRAKITO — Volver al inicio">
+        <span class="logo-mark"><img src="assets/logo.png" alt="" width="40" height="40" /></span>
+        <span class="logo-text">SOY DRAKITO</span>
+      </a>
+
+      <nav class="footer-nav" aria-label="Navegación del pie de página">
+        <a href="#sobre">Sobre mí</a>
+        <a href="#projetos">Proyectos</a>
+        <a href="#contato">Contacto</a>
+      </nav>
+
+      <p class="footer-copy">
+        © <span id="year">2026</span> SOY DRAKITO. Hecho con café y atención al detalle.
+      </p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
