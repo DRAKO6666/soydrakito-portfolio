@@ -2,6 +2,9 @@
 
 Sitio de portafolio de una sola página, con tema oscuro moderno, totalmente adaptable y sin dependencias de compilación. Basta con abrir `index.html` en el navegador.
 
+**Sitio en vivo:** <https://drako6666.github.io/soydrakito-portfolio/>
+**Repositorio:** <https://github.com/DRAKO6666/soydrakito-portfolio>
+
 ## Cómo abrirlo
 
 - **Directamente:** haz doble clic en `index.html`.
