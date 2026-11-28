@@ -266,9 +266,9 @@ Segurança técnica não chega: um site parece legítimo quando é coerente.
   para `#`. Ligue-os a repositórios/URLs reais ou retire-os.
 - **E-mail coerente com o domínio.** `juancarlospopa09@gmail.com` funciona, mas
   `hola@soydrakito.com` (redirecionado para o Gmail) parece mais profissional.
-- **Ligue as redes sociais.** Os ícones do topo apontam para TikTok, Instagram e
-  Facebook em `@soydrakito` (valores provisórios, em `index.html` → `.socials`).
-  Substitua pelos seus perfis reais antes de divulgar o site.
+- **Ligue as redes sociais.** Os ícones do topo apontam para os perfis reais
+  (TikTok `@drakito494`, Instagram `@drakito4`, Facebook `/carlosjuan.popa`),
+  definidos em `index.html` → `.socials`.
 - **Seja transparente.** Não prometa prazos que não consegue cumprir; o texto
   “respondo em menos de 24 horas” deve ser verdade.
 - **Sem dados sensíveis.** O formulário pede apenas nome, e-mail e mensagem —
