@@ -1059,42 +1059,6 @@ h1, h2, h3, p, figure, blockquote { margin: 0; }
   color: var(--muted);
 }
 
-/* ---------- Depoimentos ---------- */
-.testimonials {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-.testimonial { padding: 26px; display: flex; flex-direction: column; gap: 14px; }
-.testimonial:hover { border-color: var(--border-strong); transform: translateY(-3px); }
-.stars { color: #fbbf24; letter-spacing: .18em; font-size: .85rem; }
-.testimonial blockquote {
-  font-size: .93rem;
-  line-height: 1.7;
-  color: var(--text-soft);
-  text-wrap: pretty;
-}
-.testimonial figcaption {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-top: auto;
-  padding-top: 6px;
-}
-.t-avatar {
-  display: grid;
-  place-items: center;
-  width: 38px; height: 38px;
-  flex: none;
-  border-radius: 50%;
-  background: linear-gradient(140deg, var(--accent), var(--accent-2));
-  color: #080b12;
-  font-size: .74rem;
-  font-weight: 700;
-}
-.testimonial figcaption strong { display: block; font-size: .86rem; }
-.testimonial figcaption small { color: var(--muted); font-size: .74rem; }
-
 /* ---------- Contato ---------- */
 .contact-wrap {
   display: grid;
@@ -1296,7 +1260,6 @@ h1, h2, h3, p, figure, blockquote { margin: 0; }
   .about-grid { grid-template-columns: 1fr; }
   .portrait { max-width: 420px; }
   .skills-grid { grid-template-columns: 1fr; }
-  .testimonials { grid-template-columns: 1fr; }
   .contact-wrap { grid-template-columns: 1fr; }
 }
 

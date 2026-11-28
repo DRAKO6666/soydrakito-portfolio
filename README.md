@@ -46,7 +46,7 @@ Sitio de portafolio de una sola página, con tema oscuro moderno, totalmente ada
 3. **Favicon:** `assets/favicon.png` (128×128 px) es el icono de la pestaña. Reemplázalo por tu propio icono.
 4. **Redes sociales:** actualiza los enlaces `href` en `.socials` (GitHub, LinkedIn, Dribbble y correo).
 5. **Proyectos:** cada `<article class="card project">` tiene `data-category` (`web`, `mobile`, `ui`). Duplica un bloque para añadir un proyecto. Los enlaces «Demo» y «Código» apuntan a `#`: sustitúyelos por las URLs reales.
-6. **Experiencia y testimonios:** edita los bloques `.timeline-card` y `.testimonial`.
+6. **Experiencia:** edita los bloques `.timeline-card`.
 7. **Contacto:** cambia el correo y la ubicación en `#contato` y en el `mailto:`.
 8. **Año del pie de página:** se actualiza automáticamente con JavaScript.
 
