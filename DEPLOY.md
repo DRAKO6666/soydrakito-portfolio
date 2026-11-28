@@ -192,9 +192,8 @@ O `netlify.toml` já inclui as cabeceras de segurança e a política CSP.
 2. URL: `https://SEU-USUARIO.github.io/soydrakito/`.
 3. O `.nojekyll` já está incluído.
 
-> Em GitHub Pages de projeto (subpasta), os caminhos absolutos de `404.html`
-> (`/assets/...`) precisam de virar `/soydrakito/assets/...`. Num domínio
-> próprio ou em Netlify/Vercel/Cloudflare não é necessário mudar nada.
+> A página `404.html` é autossuficiente (logotipo em SVG embutido), por isso
+> funciona tanto na raiz como em subpastas do GitHub Pages.
 
 ### Comparação rápida
 
