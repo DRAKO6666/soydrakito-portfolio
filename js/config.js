@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
        Basin      -> "https://usebasin.com/f/xxxxxxxx"
        Tu API     -> "https://api.tudominio.com/contacto"
      El endpoint debe aceptar POST con JSON y CORS habilitado. */
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/xgakbojr",
 
   /* Asunto que verás en el correo recibido (si el servicio lo admite). */
   formSubject: "Nuevo mensaje desde el portafolio",
