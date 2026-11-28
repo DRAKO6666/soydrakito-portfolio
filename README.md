@@ -44,11 +44,15 @@ Sitio de portafolio de una sola página, con tema oscuro moderno, totalmente ada
 1. **Nombre, cargo y textos:** edita `index.html` (hero, sección «Sobre mí», pie de página y `<title>`). El idioma del documento está definido por `lang="es"` en `<html>`.
 2. **Logo:** el logotipo aparece en la cabecera y en el pie de página desde `assets/logo.png`. Sustituye ese archivo por tu imagen (cuadrada, idealmente 320×320 px o más) manteniendo el nombre, o actualiza la ruta en `index.html`.
 3. **Favicon:** `assets/favicon.png` (128×128 px) es el icono de la pestaña. Reemplázalo por tu propio icono.
-4. **Redes sociales:** actualiza los enlaces `href` en `.socials` (GitHub, LinkedIn, Dribbble y correo).
+4. **Redes sociales:** actualiza los enlaces `href` en `.socials` (TikTok, Instagram, Facebook y correo).
 5. **Proyectos:** cada `<article class="card project">` tiene `data-category` (`web`, `mobile`, `ui`). Duplica un bloque para añadir un proyecto. Los enlaces «Demo» y «Código» apuntan a `#`: sustitúyelos por las URLs reales.
 6. **Experiencia:** edita los bloques `.timeline-card`.
-7. **Contacto:** cambia el correo y la ubicación en `#contato` y en el `mailto:`.
-8. **Año del pie de página:** se actualiza automáticamente con JavaScript.
+7. **Proceso de trabajo:** las cuatro tarjetas `.process-step` (etapas y plazos).
+8. **Contacto:** cambia el correo y la ubicación en `#contato` y en el `mailto:`.
+9. **Año del pie de página:** se actualiza automáticamente con JavaScript.
+
+> **Caché de estilos:** el `<link>` del CSS lleva `?v=2`. Si editas `css/styles.css`
+> y los visitantes siguen viendo el diseño anterior, sube el número (`?v=3`).
 
 ### Colores y tipografía
 
